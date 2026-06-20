@@ -1,0 +1,115 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+.banner{
+    background-color: #222;
+    padding: 20px;
+}
+
+.menu{
+    background-color: #333;
+    padding: 15px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.imagem-principal{
+    width: 90%;
+    margin-top: 20px;
+}
+
+.main{
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.left,
+.center,
+.right{
+    width: 33.33%;
+    float: left;
+    padding: 10px;
+}
+
+.left img,
+.center img,
+.right img{
+    width: 100%;
+}
+
+@media only screen and (max-width: 620px){
+
+    .container,
+    .left,
+    .center,
+    .right{
+        width: 100%;
+    }
+
+    .left,
+    .center,
+    .right{
+        float: none;
+    }
+
+}
+.menu{
+    background-color: #333;
+}
+
+.menu ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li{
+    position: relative;
+    float: left;
+}
+
+.menu ul li a{
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu ul li a:hover{
+    background-color: #555;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    background-color: #333;
+    min-width: 180px;
+}
+
+.submenu li{
+    width: 100%;
+}
+
+.menu li:hover .submenu{
+    display: block;
+}

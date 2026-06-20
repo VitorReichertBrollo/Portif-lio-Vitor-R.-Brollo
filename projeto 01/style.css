@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: #e63946;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* SOCIAL ICONS */
+.social {
+    margin-left: 20px;
+}
+
+.social span {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* CONTAINER */
+.container {
+    width: 85%;
+    margin: 60px auto;
+}
+
+/* POSTS */
+.post {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 100px;
+}
+
+.post.reverse {
+    flex-direction: row-reverse;
+}
+
+/* IMAGE */
+.post img {
+    width: 480px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.post img:hover {
+    transform: scale(1.04);
+}
+
+/* TEXT */
+.content {
+    max-width: 520px;
+    text-align: left;
+}
+
+.content h2 {
+    color: #e63946;
+    font-size: 26px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.content p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.date {
+    color: #888;
+    margin-top: 10px;
+}
+
+.read {
+    display: inline-block;
+    margin-top: 12px;
+    color: #e63946;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+
+.read::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #e63946;
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    transition: 0.3s;
+}
+
+.read:hover::after {
+    width: 100%;
+}
+
+/* FOOTER */
+.footer {
+    background: #d62828;
+    color: white;
+    padding: 40px 80px 20px;
+    margin-top: 40px; /* controla a distância */
+}
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    header {
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .post {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .post.reverse {
+        flex-direction: column;
+    }
+
+    .post img {
+        width: 100%;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+.social a {
+    color: white;
+    margin-left: 12px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    opacity: 0.7;
+}
+.logo img {
+    height: 40px;
+}
+.main-footer {
+    background-color: #e60000;
+    color: white;
+    padding: 40px 60px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer {
+  background-color: #e52b3c;
+  color: white;
+  padding: 50px 80px;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-left {
+  max-width: 520px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-left p {
+  margin-bottom: 18px;
+}
+
+.footer-right {
+  text-align: right;
+  font-size: 14px;
+}
+
+.footer-right p {
+  margin-bottom: 10px;
+}
+
+.footer-right a {
+  color: white;
+  text-decoration: underline;
+  margin-left: 10px;
+}
+
+.footer-bottom {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 6px;
+  border: 1px solid white;
+  border-radius: 50%;
+  padding: 10px;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: white;
+  color: #e52b3c;
+}
