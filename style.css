@@ -251,7 +251,11 @@ body{
     transition: 0.3s;
 
     box-shadow: 0 0 15px #00e1ff22;
+
+    display: flex;
+    flex-direction: column;
 }
+
 
 .projeto-card:hover{
     transform: translateY(-8px);
@@ -288,6 +292,8 @@ body{
     color: #d9d9d9;
 
     padding: 0 20px 20px;
+
+    flex: 1;
 }
 
 
@@ -313,18 +319,26 @@ body{
     transition: 0.3s;
 }
 
+
 .projeto-card a:hover{
     transform: scale(1.03);
 
     box-shadow: 0 0 20px #00e1ff;
 }
-.card a{
+.card a,
+.card a:visited,
+.card a:hover,
+.card a:active{
     display: flex;
     align-items: center;
     gap: 15px;
 
-    text-decoration: none;
-    color: white;
-
     width: 100%;
+
+    text-decoration: none;
+
+    color: white;
+}
+.card a i{
+    color: #00e1ff;
 }
